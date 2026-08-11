@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504.52349999999996 1997.627" width="504.52349999999996" height="1997.627" style="--bg:#FFFFFF;--fg:#3B3B3B;--line:#3B3B3B;--accent:#005FB8;--muted:#3B3B3BCC;--surface:#F8F8F8;--border:#3B3B3B;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph" data-id="Sisi_Kapal_Data_Source" data-label="Sisi Kapal (Data Source)">
+  <rect x="156.00675" y="40" width="191.769" height="518.527" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="156.00675" y="40" width="191.769" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="168.00675" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Sisi Kapal (Data Source)</text>
+</g>
+<g class="subgraph" data-id="Analyst_Server_Cloud__Detection_Engine" data-label="Analyst Server (Cloud / Detection Engine)">
+  <rect x="40" y="686.827" width="424.52349999999996" height="266.70000000000005" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="686.827" width="424.52349999999996" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="52" y="700.827" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Analyst Server (Cloud / Detection Engine)</text>
+</g>
+<g class="subgraph" data-id="Secure_Storage" data-label="Secure Storage">
+  <rect x="165.63975" y="1081.827" width="172.503" height="110.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="165.63975" y="1081.827" width="172.503" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="177.63975" y="1095.827" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Secure Storage</text>
+</g>
+<g class="subgraph" data-id="Admin_Command_Center" data-label="Admin (Command Center)">
+  <rect x="103.28400000000002" y="1321.027" width="231.78299999999996" height="636.6" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="103.28400000000002" y="1321.027" width="231.78299999999996" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="115.28400000000002" y="1335.027" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Admin (Command Center)</text>
+</g>
+<polyline class="edge" data-from="C" data-to="D" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="Plaintext: Lat, Lon" points="228.92008333333334,519.5558333333333 228.92008333333334,600.527 152.9275,600.527 152.9275,815.727" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C" data-to="E" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="Ciphertext: Enc_Speed, Enc_Course" points="274.86241666666666,519.5558333333333 274.86241666666666,600.527 350.855,600.527 350.855,730.827" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="F" data-to="G" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Simpan Laporan" points="251.89124999999999,937.527 251.89124999999999,1125.827" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="G" data-to="H" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Download Laporan" points="251.89124999999999,1176.727 251.89124999999999,1413.9270000000001 240.98716666666667,1413.9270000000001 240.98716666666667,1449.9270000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="A" data-to="B" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Lat, Lon, Speed, Course" points="251.89125,120.9 251.89125,237.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B" data-to="C" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Encrypt Speed &amp; Course
+using Public Key" points="251.89125,274.1 251.89125,404.7" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="E" data-to="F" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Calculate: Enc_Delta_Speed,
+Enc_ROT, Enc_Risk_Score" points="350.855,767.727 350.855,864.627 279.87791666666664,864.627 279.87791666666664,900.627" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="D" data-to="F" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="152.9275,852.627 152.9275,864.627 223.9045833333333,864.627 223.9045833333333,900.627" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="I" data-to="H" data-style="dotted" data-arrow-start="false" data-arrow-end="true" points="186.45974999999999,1401.9270000000001 186.45974999999999,1413.9270000000001 197.36383333333333,1413.9270000000001 197.36383333333333,1449.9270000000001" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H" data-to="J" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Decrypt Data" points="219.1755,1486.827 219.1755,1603.127" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="J" data-to="K" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Tampilkan Speed, Course,
+dan True Risk Score" points="219.1755,1640.027 219.1755,1770.627" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="C" data-to="D" data-label="Plaintext: Lat, Lon">
+  <rect x="102.4275" y="607.527" width="100.81000000000003" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="152.8325" y="622.677" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Plaintext: Lat, Lon</text>
+</g>
+<g class="edge-label" data-from="C" data-to="E" data-label="Ciphertext: Enc_Speed, Enc_Course">
+  <rect x="254.85500000000002" y="607.527" width="191.09799999999998" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="350.404" y="622.677" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Ciphertext: Enc_Speed, Enc_Course</text>
+</g>
+<g class="edge-label" data-from="F" data-to="G" data-label="Simpan Laporan">
+  <rect x="203.89124999999996" y="1002.527" width="95.46400000000003" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="251.62324999999998" y="1017.677" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Simpan Laporan</text>
+</g>
+<g class="edge-label" data-from="G" data-to="H" data-label="Download Laporan">
+  <rect x="197.89124999999996" y="1241.727" width="107.34400000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="251.56324999999998" y="1256.8770000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Download Laporan</text>
+</g>
+<g class="edge-label" data-from="A" data-to="B" data-label="Lat, Lon, Speed, Course">
+  <rect x="185.89125" y="163.9" width="131.10400000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="251.44325000000003" y="179.05" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Lat, Lon, Speed, Course</text>
+</g>
+<g class="edge-label" data-from="B" data-to="C" data-label="Encrypt Speed &amp; Course
+using Public Key">
+  <rect x="184.89125" y="317.1" width="133.48000000000002" height="44.6" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="251.63125000000002" y="339.40000000000003" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)"><tspan x="251.63125000000002" dy="-3.3000000000000007">Encrypt Speed &amp; Course</tspan><tspan x="251.63125000000002" dy="14.3">using Public Key</tspan></text>
+</g>
+<g class="edge-label" data-from="E" data-to="F" data-label="Calculate: Enc_Delta_Speed,
+Enc_ROT, Enc_Risk_Score">
+  <rect x="273.85499999999996" y="811.8770000000001" width="153.67600000000002" height="44.6" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="350.693" y="834.177" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)"><tspan x="350.693" dy="-3.3000000000000007">Calculate: Enc_Delta_Speed,</tspan><tspan x="350.693" dy="14.3">Enc_ROT, Enc_Risk_Score</tspan></text>
+</g>
+<g class="edge-label" data-from="H" data-to="J" data-label="Decrypt Data">
+  <rect x="179.6755" y="1529.827" width="78.83200000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="219.0915" y="1544.977" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Decrypt Data</text>
+</g>
+<g class="edge-label" data-from="J" data-to="K" data-label="Tampilkan Speed, Course,
+dan True Risk Score">
+  <rect x="148.1755" y="1683.027" width="141.20200000000003" height="44.6" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="218.7765" y="1705.327" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)"><tspan x="218.7765" dy="-3.3000000000000007">Tampilkan Speed, Course,</tspan><tspan x="218.7765" dy="14.3">dan True Risk Score</tspan></text>
+</g>
+<g class="node" data-id="A" data-label="Sensor AIS Kapal" data-shape="rectangle">
+  <rect x="179.04625000000001" y="84" width="145.69" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="251.89125" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Sensor AIS Kapal</text>
+</g>
+<g class="node" data-id="B" data-label="Modul Enkripsi PHE" data-shape="rounded">
+  <rect x="172.00675" y="237.2" width="159.769" height="36.900000000000006" rx="6" ry="6" fill="#f9d0c4" stroke="#333" stroke-width="2px" />
+  <text x="251.89125" y="255.64999999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Modul Enkripsi PHE</text>
+</g>
+<g class="node" data-id="C" data-label="Data Hibrida" data-shape="diamond">
+  <polygon points="251.89125,404.7 320.80475,473.6135 251.89125,542.527 182.97775000000001,473.6135" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="251.89125" y="473.6135" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Data Hibrida</text>
+</g>
+<g class="node" data-id="D" data-label="Geofence &amp; Border Check" data-shape="rectangle">
+  <rect x="56" y="815.727" width="193.855" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="152.9275" y="834.177" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Geofence &amp; Border Check</text>
+</g>
+<g class="node" data-id="E" data-label="Homomorphic Computation" data-shape="rectangle">
+  <rect x="253.18650000000002" y="730.827" width="195.33699999999996" height="36.900000000000006" rx="0" ry="0" fill="#f9d0c4" stroke="#333" stroke-width="2px" />
+  <text x="350.855" y="749.277" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Homomorphic Computation</text>
+</g>
+<g class="node" data-id="F" data-label="PHE Data Aggregator" data-shape="rounded">
+  <rect x="167.93124999999998" y="900.627" width="167.92000000000002" height="36.900000000000006" rx="6" ry="6" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="251.89124999999999" y="919.077" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">PHE Data Aggregator</text>
+</g>
+<g class="node" data-id="G" data-label="Database SQLite" data-shape="cylinder">
+  <rect x="181.63975" y="1132.827" width="140.503" height="36.900000000000006" fill="var(--_node-fill)" stroke="none" />
+  <line x1="181.63975" y1="1132.827" x2="181.63975" y2="1169.727" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="322.14275" y1="1132.827" x2="322.14275" y2="1169.727" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <ellipse cx="251.89124999999999" cy="1169.727" rx="70.2515" ry="7" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <ellipse cx="251.89124999999999" cy="1132.827" rx="70.2515" ry="7" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="251.89124999999999" y="1151.277" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Database SQLite</text>
+</g>
+<g class="node" data-id="H" data-label="Modul Dekripsi" data-shape="rectangle">
+  <rect x="153.7405" y="1449.9270000000001" width="130.87" height="36.900000000000006" rx="0" ry="0" fill="#d4edda" stroke="#333" stroke-width="2px" />
+  <text x="219.1755" y="1468.3770000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Modul Dekripsi</text>
+</g>
+<g class="node" data-id="I" data-label="Private Key" data-shape="stadium">
+  <rect x="131.02825" y="1365.027" width="110.863" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="#ffeeba" stroke="#333" stroke-width="2px" />
+  <text x="186.45975" y="1383.477" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Private Key</text>
+</g>
+<g class="node" data-id="J" data-label="Dashboard Intelijen Maritim" data-shape="rectangle">
+  <rect x="119.28400000000002" y="1603.127" width="199.78299999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="219.1755" y="1621.577" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Dashboard Intelijen Maritim</text>
+</g>
+<g class="node" data-id="K" data-label="Identifikasi Spoofing" data-shape="circle">
+  <circle cx="219.1755" cy="1856.127" r="85.5" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="219.1755" y="1856.127" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Identifikasi Spoofing</text>
+</g>
+</svg>

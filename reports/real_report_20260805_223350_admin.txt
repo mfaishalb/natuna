@@ -1,0 +1,22 @@
+=========================================
+      NATUNA GPS SPOOFING REPORT
+=========================================
+Run ID       : 20260805_223350_admin
+Total Points : 98
+Anomalies    : 0
+=========================================
+Detail summary:
+✅ No spoofing detected. Normal operation.
+
+Data preview:
+          Timestamp          Lat/Lon  Real Speed (knots)  Real Course (deg)  Delta Speed  Rate of Turn  Computed Risk Score Speed Anomaly Course Anomaly   Status  PHE Status
+2026-06-01 08:02:00 5.0000, 108.0100                12.0               90.0          0.0           0.0                    0          ✅ No           ✅ No ✅ NORMAL 🔒 Encrypted
+2026-06-01 08:03:00 5.0000, 108.0150                12.0               90.0         12.0          90.0                   25          ✅ No          🚨 Yes ✅ NORMAL 🔒 Encrypted
+2026-06-01 08:04:00 5.0000, 108.0200                12.0               90.0         12.0          90.0                   25          ✅ No          🚨 Yes ✅ NORMAL 🔒 Encrypted
+2026-06-01 08:05:00 5.0000, 108.0250                12.0               90.0         12.0          90.0                   25          ✅ No          🚨 Yes ✅ NORMAL 🔒 Encrypted
+2026-06-01 08:06:00 5.0000, 108.0300                12.0               90.0         12.0          90.0                   25          ✅ No          🚨 Yes ✅ NORMAL 🔒 Encrypted
+2026-06-01 08:07:00 5.0000, 108.0350                12.0               90.0         12.0          90.0                   25          ✅ No          🚨 Yes ✅ NORMAL 🔒 Encrypted
+2026-06-01 08:08:00 5.0000, 108.0400                12.0               90.0         12.0          90.0                   25          ✅ No          🚨 Yes ✅ NORMAL 🔒 Encrypted
+2026-06-01 08:09:00 5.0000, 108.0450                12.0               90.0         12.0          90.0                   25          ✅ No          🚨 Yes ✅ NORMAL 🔒 Encrypted
+2026-06-01 08:10:00 5.0000, 108.0500                12.0               90.0         12.0          90.0                   25          ✅ No          🚨 Yes ✅ NORMAL 🔒 Encrypted
+2026-06-01 08:11:00 5.0000, 108.0550                12.0               90.0         12.0          90.0                   25          ✅ No          🚨 Yes ✅ NORMAL 🔒 Encrypted

@@ -1,0 +1,11 @@
+{
+    "total_records": 194,
+    "average_processing_time_ms": 0.5956520613348327,
+    "average_encryption_time_ms": 11.251698979433467,
+    "average_ciphertext_size_bytes": 48.0,
+    "average_plaintext_size_bytes": 24.0,
+    "average_decryption_time_ms": 12.984253061199988,
+    "maximum_error": 0.0,
+    "minimum_error": 0.0,
+    "average_error": 0.0
+}
